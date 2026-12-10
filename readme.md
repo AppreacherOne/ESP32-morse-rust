@@ -1,5 +1,5 @@
 # MORSE CODE ENCODER
-## Documentation
+## Details
 
 The goal of this project was to create a morse code encoder, which will use a buzzer to beep the code.
 I am using an ESP32 DevKit, with an active buzzer. It’s running native rust with the embassy framework for asynchronousness.
